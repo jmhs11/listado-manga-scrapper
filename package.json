@@ -15,7 +15,7 @@
   "license": "ISC",
   "dependencies": {
     "async-retry": "1.3.3",
-    "playwright": "1.49.1"
+    "playwright": "1.55.1"
   },
   "devDependencies": {
     "@types/async-retry": "1.4.9",
